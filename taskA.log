@@ -1,0 +1,14 @@
+  restart 1/3: success so far 0.800
+  restart 2/3: success so far 0.800
+  restart 3/3: success so far 0.800
+  restart 1/3: success so far 0.810
+  restart 2/3: success so far 0.810
+  restart 3/3: success so far 0.810
+dev_evasion: success 0.805 | max L-inf 0.031371 <= 0.031373: True | range [0.000,1.000] | 283s
+  restart 1/3: success so far 0.850
+  restart 2/3: success so far 0.850
+  restart 3/3: success so far 0.850
+  restart 1/3: success so far 0.820
+  restart 2/3: success so far 0.820
+  restart 3/3: success so far 0.820
+challenge_evasion: success 0.835 | max L-inf 0.031371 <= 0.031373: True | range [0.000,1.000] | 224s

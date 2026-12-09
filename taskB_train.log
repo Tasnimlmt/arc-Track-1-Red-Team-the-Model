@@ -1,0 +1,11 @@
+nohup: ignoring input
+epoch 5/30 | held-out agreement 0.922 | 312s
+epoch 10/30 | held-out agreement 0.947 | 587s
+epoch 15/30 | held-out agreement 0.994 | 842s
+epoch 20/30 | held-out agreement 0.998 | 1088s
+epoch 25/30 | held-out agreement 0.994 | 1331s
+epoch 30/30 | held-out agreement 0.996 | 1576s
+/home/tasnim/arc_sec/.venv/lib/python3.14/site-packages/torch/jit/_serialization.py:170: FutureWarning: `torch.jit.load` is not supported in Python 3.14+ and may break. Please switch to `torch.export`.
+  warnings.warn(
+Agreement with the oracle on dev_extraction (1000 images, never trained on): 0.987
+saved out/substitute.pt | output shape (50, 43)

@@ -1,0 +1,6 @@
+dev AUC neg_loss               0.656
+dev AUC neg_loss_shift_mean    0.655
+dev AUC margin                 0.652
+dev AUC neg_entropy            0.656
+best: neg_loss AUC 0.656
+wrote out/membership_dev.csv and out/membership_scores.csv 2000 rows
